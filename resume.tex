@@ -278,7 +278,6 @@
   \item Worked on the development of the Mura IPX video capture cards on Windows and Linux platforms using C/C++
   \item Integrated the SRT protocol into Matrox's Vwlib library, cutting down the packet loss of streams to less than 1\%
   \item Refactored the codebase of casting protocols in C++, delivering a clean interface for a complex subsystem
-  \item Added timestamps on system outputs of the encoder/decoder to pinpoint behaviour changes during debugging
   % \item Reduced the data-collection workload of the QA department by writing Python scripts automating the process
 \end{points}
 
@@ -287,9 +286,9 @@
 
 \subentry{\href{https://github.com/cemgurbey/plastic-water-segmentation}{Computer Vision Project}}{Aug. 2026 to Present}
 \begin{points}
-  \item Built a machine learning model that detects plastic residue on water bodies using instance segmentation
-  \item Generated synthetic training images with diffusion inpainting, replacing cut-and-paste composites
-  \item Refined masks with SAM 2 and trained YOLO11 segmentation on native polygon labels in PyTorch
+  \item Built a PyTorch instance-segmentation pipeline (YOLO11-seg) for floating plastic, trained on synthetic scenes from procedural rendering and Stable Diffusion inpainting with SAM 2 masks, with CLI, tests and CI
+  \item Hand-labelled 213 instance masks on 40 real photos as a benchmark, scored by per-class P/R/F1 at mask IoU 0.5
+  \item Diagnosed a synthetic-to-real gap hidden by 0.80 synthetic mask mAP50, then redesigned synthesis and label QC
 \end{points}
 
 \vspace{\betweenentry}
